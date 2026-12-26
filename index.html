@@ -1,0 +1,276 @@
+Шаг 2. Вставляем HTML-код
+Подставил ФИО и контактную почту. Сделал единую страницу с переключением между русским, английским и китайским языками, без внешних скриптов и дополнительных библиотек.
+
+Скопируй весь код ниже и вставь в редактор index.html на GitHub.
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cluelyra — Privacy Policy</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f6f2e9;
+  color: #30362f;
+  font-family: system-ui, sans-serif;
+  line-height: 1.7;
+}
+main {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 24px #0000000a;
+}
+header {
+  text-align: center;
+  border-bottom: 1px solid #e1e5dc;
+  padding-bottom: 24px;
+}
+.brand {
+  font-size: 38px;
+  font-weight: 750;
+  color: #42634d;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0;
+}
+button {
+  background: #edf2eb;
+  border: 1px solid #d6e0d3;
+  color: #42634d;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 15px;
+}
+button.active {
+  background: #42634d;
+  color: white;
+}
+h1 { font-size: 27px; }
+h2 { font-size: 20px; color: #42634d; }
+a { color: #42634d; overflow-wrap: anywhere; }
+section[hidden] { display: none; }
+footer {
+  text-align: center;
+  color: #727b70;
+  border-top: 1px solid #e1e5dc;
+  margin-top: 32px;
+  padding-top: 20px;
+  font-size: 13px;
+}
+@media (max-width: 600px) {
+  main { margin: 12px; padding: 20px; }
+  h1 { font-size: 23px; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">Cluelyra</div>
+<div>Huawei AppGallery</div>
+<div>ru.mastil12.cluelyra</div>
+</header>
+
+<nav aria-label="Language">
+<button id="btn-ru" onclick="showLang('ru')">Русский</button>
+<button id="btn-en" onclick="showLang('en')">English</button>
+<button id="btn-zh" onclick="showLang('zh')">简体中文</button>
+</nav>
+
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности</h1>
+<p>Дата вступления в силу: 26 декабря 2026 г.</p>
+
+<h2>1. Общие положения</h2>
+<p>Настоящая политика описывает обработку данных в мобильном приложении Cluelyra, распространяемом через Huawei AppGallery.</p>
+<p>Разработчик: Kulbovskii Nikita Dmitrievich.</p>
+<p>Идентификатор приложения: ru.mastil12.cluelyra.</p>
+
+<h2>2. Обрабатываемые данные</h2>
+<p>Приложение предназначено для решения кроссвордов. Игровые настройки, результаты, баллы и прогресс могут сохраняться локально на устройстве пользователя.</p>
+<p>При использовании рекламного SDK могут обрабатываться следующие категории данных:</p>
+<ul>
+<li>Рекламные идентификаторы устройства, если доступны.</li>
+<li>IP-адрес и сведения о сетевом подключении.</li>
+<li>Модель устройства, версия операционной системы и язык.</li>
+<li>Сведения о показах рекламы и взаимодействии с ней.</li>
+<li>Технические и диагностические сведения.</li>
+</ul>
+
+<h2>3. Цели обработки</h2>
+<p>Данные используются для обеспечения работы приложения, сохранения игрового прогресса, показа рекламы, начисления игровых вознаграждений, диагностики ошибок, обеспечения безопасности и предотвращения мошенничества.</p>
+<p>Обработка осуществляется на применимых законных основаниях, включая согласие пользователя, когда оно требуется законодательством.</p>
+
+<h2>4. Сторонние сервисы</h2>
+<p>Приложение использует Yandex Mobile Ads SDK для показа баннерной, нативной, межстраничной рекламы и рекламы с вознаграждением.</p>
+<p>Рекламный сервис может самостоятельно обрабатывать данные в соответствии со своей политикой конфиденциальности:</p>
+<p><a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности Яндекса</a></p>
+
+<h2>5. Передача данных</h2>
+<p>Технические и рекламные данные могут передаваться поставщику рекламных услуг и его партнёрам для обеспечения работы рекламы. Обработка может происходить за пределами страны проживания пользователя с соблюдением применимых требований законодательства.</p>
+<p>Данные также могут предоставляться уполномоченным органам в случаях, предусмотренных законом.</p>
+
+<h2>6. Хранение и безопасность</h2>
+<p>Локальные игровые данные могут храниться до их удаления пользователем или очистки данных приложения. Сроки хранения информации рекламным сервисом определяются его собственной политикой и применимым законодательством.</p>
+<p>Разработчик принимает разумные меры для защиты обрабатываемой информации.</p>
+
+<h2>7. Права пользователя</h2>
+<p>В соответствии с применимым законодательством пользователь может запросить доступ к своим данным, их исправление, удаление, ограничение обработки, отозвать согласие и обратиться в уполномоченный орган по защите данных.</p>
+<p>Управление рекламным идентификатором и персонализацией рекламы может осуществляться через доступные системные настройки устройства.</p>
+<p>Для удаления локального прогресса можно очистить данные приложения в настройках Android. Это может привести к потере игровых результатов.</p>
+<p>Для запросов, связанных с данными, обработанными разработчиком, используйте контактную почту ниже. Для данных рекламного сервиса также можно обратиться непосредственно к его оператору.</p>
+
+<h2>8. Конфиденциальность детей</h2>
+<p>Разработчик намеренно не запрашивает у детей персональные данные. Обработка данных несовершеннолетних должна осуществляться с соблюдением применимого законодательства и необходимых требований к согласию законных представителей.</p>
+
+<h2>9. Изменения политики</h2>
+<p>Политика может обновляться при изменении функциональности приложения, используемых сервисов или законодательства. Актуальная версия публикуется на данной странице.</p>
+
+<h2>10. Контактная информация</h2>
+<p>Разработчик: Kulbovskii Nikita Dmitrievich.</p>
+<p>Email: <a href="mailto:nkddnk3659833@gmail.com">nkddnk3659833@gmail.com</a></p>
+</section>
+
+<section id="en" lang="en" hidden>
+<h1>Privacy Policy</h1>
+<p>Effective date: December 26, 2026.</p>
+
+<h2>1. General information</h2>
+<p>This policy describes data processing in the Cluelyra mobile application distributed through Huawei AppGallery.</p>
+<p>Developer: Kulbovskii Nikita Dmitrievich.</p>
+<p>Application ID: ru.mastil12.cluelyra.</p>
+
+<h2>2. Data processed</h2>
+<p>Cluelyra is a crossword puzzle application. Game settings, results, points and progress may be stored locally on the user's device.</p>
+<p>The advertising SDK may process the following categories of data:</p>
+<ul>
+<li>Device advertising identifiers, where available.</li>
+<li>IP address and network connection information.</li>
+<li>Device model, operating system version and language.</li>
+<li>Advertising impressions and interactions.</li>
+<li>Technical and diagnostic information.</li>
+</ul>
+
+<h2>3. Purposes of processing</h2>
+<p>Data is processed to provide application functionality, save game progress, display advertisements, provide in-game rewards, diagnose errors, maintain security and prevent fraud.</p>
+<p>Processing relies on applicable legal grounds, including user consent where legally required.</p>
+
+<h2>4. Third-party services</h2>
+<p>The application uses Yandex Mobile Ads SDK to display banner, native, interstitial and rewarded advertisements.</p>
+<p>The advertising provider may independently process data according to its own privacy policy:</p>
+<p><a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Privacy Policy</a></p>
+
+<h2>5. Data sharing and transfers</h2>
+<p>Technical and advertising data may be shared with the advertising provider and its partners to deliver advertising services. Processing may take place outside the user's country of residence, subject to applicable legal requirements.</p>
+<p>Data may also be disclosed to competent authorities where required by law.</p>
+
+<h2>6. Retention and security</h2>
+<p>Local game data may be retained until the user deletes it or clears application data. Retention periods for advertising data are determined by the advertising provider's policy and applicable law.</p>
+<p>The developer takes reasonable measures to protect processed information.</p>
+
+<h2>7. User rights</h2>
+<p>Subject to applicable law, users may request access, correction, deletion or restriction of processing, withdraw consent and lodge a complaint with a competent data protection authority.</p>
+<p>Advertising identifiers and personalization preferences may be managed through available device settings.</p>
+<p>Users may delete local game progress by clearing application data in Android settings. This may result in loss of game results.</p>
+<p>For requests concerning data processed by the developer, contact the email address below. Users may also contact the advertising provider directly regarding data it processes.</p>
+
+<h2>8. Children's privacy</h2>
+<p>The developer does not intentionally request personal data from children. Processing children's data must comply with applicable law and parental consent requirements.</p>
+
+<h2>9. Policy updates</h2>
+<p>This policy may be updated when application functionality, third-party services or legal requirements change. The current version will be published on this page.</p>
+
+<h2>10. Contact information</h2>
+<p>Developer: Kulbovskii Nikita Dmitrievich.</p>
+<p>Email: <a href="mailto:nkddnk3659833@gmail.com">nkddnk3659833@gmail.com</a></p>
+</section>
+
+<section id="zh" lang="zh-CN" hidden>
+<h1>隐私政策</h1>
+<p>生效日期：2026年12月26日。</p>
+
+<h2>1. 基本信息</h2>
+<p>本隐私政策说明通过华为应用市场（Huawei AppGallery）发布的 Cluelyra 移动应用程序的数据处理方式。</p>
+<p>开发者：Kulbovskii Nikita Dmitrievich。</p>
+<p>应用程序包名：ru.mastil12.cluelyra。</p>
+
+<h2>2. 处理的数据</h2>
+<p>Cluelyra 是一款填字游戏应用。游戏设置、游戏成绩、积分和游戏进度可能保存在用户设备本地。</p>
+<p>广告 SDK 可能处理以下类型的数据：</p>
+<ul>
+<li>设备广告标识符（如可用）。</li>
+<li>IP 地址和网络连接信息。</li>
+<li>设备型号、操作系统版本及语言。</li>
+<li>广告展示及互动信息。</li>
+<li>技术和诊断信息。</li>
+</ul>
+
+<h2>3. 数据处理目的</h2>
+<p>数据用于提供应用功能、保存游戏进度、展示广告、发放游戏奖励、诊断错误、保障安全及防止欺诈。</p>
+<p>数据处理依据适用法律规定的合法基础进行，包括在法律要求时取得用户同意。</p>
+
+<h2>4. 第三方服务</h2>
+<p>本应用使用 Yandex Mobile Ads SDK 展示横幅广告、原生广告、插屏广告和激励广告。</p>
+<p>广告服务提供商可能根据其自身的隐私政策独立处理数据：</p>
+<p><a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex 隐私政策</a></p>
+
+<h2>5. 数据共享与跨境传输</h2>
+<p>为提供广告服务，技术数据和广告数据可能与广告服务提供商及其合作伙伴共享。数据可能在用户居住国或地区之外处理，并遵守适用法律要求。</p>
+<p>在法律要求的情况下，数据也可能提供给有关主管机关。</p>
+
+<h2>6. 数据保存与安全</h2>
+<p>本地游戏数据可能保存至用户删除数据或清除应用数据为止。广告数据的保存期限由广告服务提供商的政策及适用法律决定。</p>
+<p>开发者采取合理措施保护所处理的信息。</p>
+
+<h2>7. 用户权利</h2>
+<p>根据适用法律，用户有权请求访问、更正、删除个人信息、限制数据处理、撤回同意，并向有关数据保护主管机关提出投诉。</p>
+<p>用户可以通过设备提供的系统设置管理广告标识符及个性化广告偏好。</p>
+<p>用户可以通过 Android 系统设置清除应用数据，从而删除本地游戏进度。此操作可能导致游戏成绩丢失。</p>
+<p>如需行使与开发者处理的数据相关的权利，请通过下方电子邮件联系开发者。对于广告服务提供商处理的数据，用户也可以直接联系该服务提供商。</p>
+
+<h2>8. 儿童隐私</h2>
+<p>开发者不会故意向儿童索取个人信息。儿童个人信息的处理应遵守适用法律及监护人同意要求。</p>
+
+<h2>9. 政策更新</h2>
+<p>当应用功能、第三方服务或法律要求发生变化时，本政策可能更新。最新版本将在本页面发布。</p>
+
+<h2>10. 联系方式</h2>
+<p>开发者：Kulbovskii Nikita Dmitrievich。</p>
+<p>电子邮件：<a href="mailto:nkddnk3659833@gmail.com">nkddnk3659833@gmail.com</a></p>
+</section>
+
+<footer>
+© 2026 Cluelyra<br>
+Kulbovskii Nikita Dmitrievich
+</footer>
+</main>
+
+<script>
+function showLang(lang) {
+  ['ru', 'en', 'zh'].forEach(function(id) {
+    document.getElementById(id).hidden = id !== lang;
+    document.getElementById('btn-' + id)
+      .classList.toggle('active', id === lang);
+  });
+  document.documentElement.lang =
+    lang === 'zh' ? 'zh-CN' : lang;
+}
+const language = navigator.language.toLowerCase();
+showLang(
+  language.startsWith('zh') ? 'zh' :
+  language.startsWith('ru') ? 'ru' : 'en'
+);
+</script>
+</body>
+</html>
